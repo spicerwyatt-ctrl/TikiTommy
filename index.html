@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiki Tommy Live — Live</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell mobile-only">
+    <div class="mobile-frame">
+      <main class="mobile-page">
+        <div class="mobile-top">
+          <div class="mobile-logo">
+            <div class="logo-badge"><img src="assets/images/logo-source.png" alt="Tiki Tommy"></div>
+            <div class="logo-title">Tiki Tommy Live</div>
+          </div>
+          <div class="icon-btn">☰</div>
+        </div>
+
+        <div class="mobile-camera">
+          <img src="assets/images/cam-beach.jpg" alt="Live beach camera">
+          <div class="live-chip mobile-live">● LIVE</div>
+        </div>
+
+        <div class="cond-bar">
+          <div>
+            <div class="cond-label">🌊 Good Surf</div>
+            <div class="muted" style="color:rgba(255,255,255,.9);font-weight:600;">Light offshore</div>
+          </div>
+          <button class="pill-btn" onclick="goToMap()">See Nearby →</button>
+        </div>
+
+        <div class="tommy-card">
+          <div class="avatar"><img src="assets/images/tommy-mascot.png" alt="Tommy"></div>
+          <div class="tommy-quote">Tommy: “Waves are hittin”</div>
+        </div>
+
+        <div class="mobile-section-label">What’s Happening Now</div>
+        <div class="mobile-list">
+          <a class="mobile-card" href="map.html">
+            <div class="spot-thumb"><img src="assets/images/spot-claytons.jpg" alt="Clayton's"></div>
+            <div>
+              <div class="spot-title">Clayton’s Beach Bar</div>
+              <div class="spot-meta"><span>0.3 mi</span><span>🔥 Packed</span></div>
+            </div>
+            <div class="arrow">›</div>
+          </a>
+          <a class="mobile-card" href="map.html">
+            <div class="spot-thumb"><img src="assets/images/spot-isla.jpg" alt="Isla Blanca"></div>
+            <div>
+              <div class="spot-title">Tequila Sunset</div>
+              <div class="spot-meta"><span>0.4 mi</span><span>🍹 Chill</span></div>
+            </div>
+            <div class="arrow">›</div>
+          </a>
+          <a class="mobile-card" href="map.html">
+            <div class="spot-thumb"><img src="assets/images/spot-taco.jpg" alt="Taco Spot"></div>
+            <div>
+              <div class="spot-title">Taco Spot</div>
+              <div class="spot-meta"><span>0.1 mi</span><span>🌮 Quick Bite</span></div>
+            </div>
+            <div class="arrow">›</div>
+          </a>
+        </div>
+      </main>
+      <nav class="bottom-nav">
+        <a class="active" href="index.html"><span class="nav-ico">⌂</span><span>Live</span></a>
+        <a href="explore.html"><span class="nav-ico">⌕</span><span>Explore</span></a>
+        <a href="map.html"><span class="nav-ico">⌖</span><span>Map</span></a>
+        <a href="saved.html"><span class="nav-ico">♡</span><span>Saved</span></a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="desktop-only">
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo-wrap">
+          <div class="logo-badge"><img src="assets/images/logo-source.png" alt="Tiki Tommy"></div>
+          <div class="logo-text">
+            <div class="logo-title">Tiki Tommy Live</div>
+            <div class="logo-sub">South Padre Island</div>
+          </div>
+        </div>
+        <nav class="top-nav">
+          <a class="active" href="desktop.html">Live</a>
+          <a href="explore.html">Explore</a>
+          <a href="map.html">Map</a>
+          <a href="saved.html">Saved</a>
+        </nav>
+        <div class="header-actions"><div class="icon-btn">⌕</div><button class="cta-btn">Login</button></div>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="hero">
+        <img src="assets/images/hero-beach.jpg" alt="South Padre live cam">
+        <div class="hero-content">
+          <div class="live-chip">● LIVE</div>
+          <h1 class="hero-title">South Padre Island</h1>
+          <div class="hero-meta"><span>🌊 Good Surf</span><span>Light offshore</span><span>Waist to chest high</span></div>
+        </div>
+      </section>
+      <div style="display:grid;grid-template-columns:1fr 220px;gap:14px;margin-top:16px;align-items:center;">
+        <div class="desktop-searchbar"><span>⌕</span><input placeholder="Find bars, beaches, food…"></div>
+        <button class="cta-btn" onclick="goToMap()">See Nearby →</button>
+      </div>
+      <div class="grid-desktop">
+        <div class="stack">
+          <div>
+            <h2 class="section-title">🏖️ Top Spots Nearby</h2>
+            <div class="condition-banner">
+              <img class="bg" src="assets/images/cam-beach.jpg" alt="Surf">
+              <div class="inner">
+                <div class="condition-text">
+                  <h2>Good Surf</h2>
+                  <div class="condition-stats"><span>☀️ 78°F</span><span>Light offshore</span><span>6:23 PM</span></div>
+                </div>
+                <div class="mascot-mini"><img src="assets/images/tommy-mascot.png" alt="Tommy"></div>
+              </div>
+            </div>
+          </div>
+          <div class="cards-list">
+            <div class="spot-card"><div class="spot-thumb"><img src="assets/images/spot-claytons.jpg"></div><div><h3 class="spot-title">Clayton’s Beach Bar</h3><div class="spot-meta"><span>0.3 mi</span><span>🔥 Packed</span></div></div><div class="arrow">›</div></div>
+            <div class="spot-card"><div class="spot-thumb"><img src="assets/images/spot-isla.jpg"></div><div><h3 class="spot-title">Tequila Sunset</h3><div class="spot-meta"><span>0.4 mi</span><span>🍹 Chill</span></div></div><div class="arrow">›</div></div>
+            <div class="spot-card"><div class="spot-thumb"><img src="assets/images/spot-taco.jpg"></div><div><h3 class="spot-title">Taco Spot</h3><div class="spot-meta"><span>0.1 mi</span><span>🌮 Quick Bite</span></div></div><div class="arrow">›</div></div>
+          </div>
+        </div>
+        <aside class="side-card side-map">
+          <img src="assets/images/hero-beach.jpg" alt="Map preview">
+          <div class="map-popup">
+            <h3 class="popup-title">Sapphire Beach</h3>
+            <p class="popup-sub">Chill Spot • 0.5 mi</p>
+            <button class="primary-btn">Get Directions</button>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
